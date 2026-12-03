@@ -1,0 +1,16 @@
+package com.joysistvi.s02.activity; //package
+
+public class HelloWorld_ActivityTest { //class
+
+    public static void main(String[] args) { // main method
+
+        System.out.println("Hello World");
+
+    }
+}
+
+/*
+    Multi-line comments
+
+    Main Method:entry point of programs execution
+ */
