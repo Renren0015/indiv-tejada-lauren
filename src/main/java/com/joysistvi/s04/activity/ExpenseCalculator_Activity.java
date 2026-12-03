@@ -30,6 +30,6 @@ public class ExpenseCalculator_Activity {
         System.out.println("-----------------------------------------");
         System.out.printf("Remaining Balance     : %.2f \n", totalIncome);
         System.out.println("=========================================");
-        
+
     }
 }
