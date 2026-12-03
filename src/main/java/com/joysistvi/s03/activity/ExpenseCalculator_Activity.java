@@ -28,6 +28,7 @@ public class ExpenseCalculator_Activity {
         System.out.printf("Rent                  : %.1f%s\n", percentageRent, "%");
         System.out.printf("Utility Bill          : %.1f%s\n", percentageUtility, "%");
         System.out.println("-----------------------------------------");
+        System.out.printf("Total Expenses        : %.2f \n", totalExpenses);
         System.out.printf("Remaining Balance     : %.2f \n", totalIncome);
         System.out.println("=========================================");
 
