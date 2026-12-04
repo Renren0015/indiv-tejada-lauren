@@ -5,25 +5,86 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/src/.idea/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s04/activity/Operator_Activity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s04/activity/Operator_Activity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.000000008165466" />
+      <entry key="S10" value="1.000102633375954" />
+      <entry key="S30" value="1.1047342648665412" />
+      <entry key="S60" value="1.746915796587581" />
+      <entry key="M2" value="3.096442562545429" />
+      <entry key="M5" value="5.6039732966475295" />
+      <entry key="M10" value="9.615258871391998" />
+      <entry key="M15" value="13.471221836699591" />
+      <entry key="M30" value="21.826088947256963" />
+      <entry key="H1" value="29.81679609303848" />
+      <entry key="H2" value="35.55756820194075" />
+      <entry key="H4" value="39.03329213463934" />
+      <entry key="D1" value="42.30155260269075" />
+      <entry key="W1" value="42.8992619985294" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.242433548629743E-13" />
+      <entry key="MS500" value="0.0029521873599926292" />
+      <entry key="S2" value="0.23309662160920813" />
+      <entry key="S5" value="0.5584887016203585" />
+      <entry key="S10" value="0.7473210164449803" />
+      <entry key="S30" value="0.9074772620019467" />
+      <entry key="S60" value="0.9528221736547802" />
+      <entry key="M2" value="0.9923282604233988" />
+      <entry key="M5" value="1.3833947999231502" />
+      <entry key="M10" value="2.5817380397878056" />
+      <entry key="M15" value="3.6911037638744295" />
+      <entry key="M30" value="5.779912521265566" />
+      <entry key="H1" value="7.502982978520015" />
+      <entry key="H2" value="8.632473490838862" />
+      <entry key="H4" value="9.283038456844865" />
+      <entry key="D1" value="9.875565260067912" />
+      <entry key="W1" value="9.982098008318449" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="7.216048542988283E-11" />
+      <entry key="MS500" value="0.009397032141248464" />
+      <entry key="S2" value="0.38433672753102865" />
+      <entry key="S5" value="0.9783055165990708" />
+      <entry key="S10" value="1.3846721011536025" />
+      <entry key="S30" value="1.8685192226196774" />
+      <entry key="S60" value="2.6209675422270386" />
+      <entry key="M2" value="4.044103841288683" />
+      <entry key="M5" value="6.962496632197259" />
+      <entry key="M10" value="12.178175509343491" />
+      <entry key="M15" value="17.14634727735564" />
+      <entry key="M30" value="27.59485598021892" />
+      <entry key="H1" value="37.31287031284949" />
+      <entry key="H2" value="44.18613539142922" />
+      <entry key="H4" value="48.31424453163246" />
+      <entry key="D1" value="52.1767497122945" />
+      <entry key="W1" value="52.88130688373141" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3Mx27bINVtrIKlGmBKNVkOWqT7L" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -31,7 +92,10 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.IfStatement.executor": "Run",
+    "Application.LogicalOperator.executor": "Run",
     "Application.Operator_Activity.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -48,7 +112,33 @@
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.IfStatement">
+    <configuration name="IfStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s05.discussion.IfStatement" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s05.discussion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LogicalOperator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s04.discussion.LogicalOperator" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s04.discussion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Operator_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s04.activity.Operator_Activity" />
       <module name="indiv-tejada-lauren" />
@@ -64,15 +154,17 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.IfStatement" />
         <item itemvalue="Application.Operator_Activity" />
+        <item itemvalue="Application.LogicalOperator" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.58" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.58" />
       </set>
     </attachedChunks>
   </component>
