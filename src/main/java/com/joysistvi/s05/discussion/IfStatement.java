@@ -1,5 +1,7 @@
 package com.joysistvi.s05.discussion;
 
+import java.util.Scanner;
+
 public class IfStatement {
 
     public static void main(String[] args) {
@@ -7,8 +9,11 @@ public class IfStatement {
         // Program that identifies grades equivalent letter
         // Validation
 
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter grade: ");
+        int grade = sc.nextInt();
+
         //Guard Clause or Early Exit
-        int grade = 105;
 
         String remark = "";
 
