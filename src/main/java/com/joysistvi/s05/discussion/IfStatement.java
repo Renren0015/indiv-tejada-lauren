@@ -4,23 +4,54 @@ public class IfStatement {
 
     public static void main(String[] args) {
 
-        //Program that identifies grades equivalent letter
+        // Program that identifies grades equivalent letter
+        // Validation
 
-        int grade = 90;
+        //Guard Clause or Early Exit
+        int grade = 105;
 
         String remark = "";
 
+        if (grade < 0 || grade > 100) {
+            System.out.println("Invalid grade");
+            return;
+        }
+
         if (grade >= 90) { // 90 - 100
             remark = "A";
-        } else if (grade >= 80) { // 80 - 89
+        } else if (grade > 80) { // 80 - 89
             remark = "B";
         } else if (grade >= 75) { // 75 - 79
             remark = "C";
         } else {
             remark = "F"; // 74 below
         }
-
         System.out.println("Remark: " + remark);
+
+        /*
+        int grade = 105;
+
+        String remark = "";
+
+        //Nested Statement
+        if (grade >= 0 || grade <= 100) {
+
+            // Inner If Statement
+            if (grade >= 90) { // 90 - 100
+                remark = "A";
+            } else if (grade > 80) { // 80 - 89
+                remark = "B";
+            } else if (grade >= 75) { // 75 - 79
+                remark = "C";
+            } else {
+                remark = "F"; // 74 below
+            }
+
+            System.out.println("Remark: " + remark);
+
+        } else {
+            System.out.println("Invalid Grade");
+        }*/
 
     }
 }
