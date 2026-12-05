@@ -22,7 +22,9 @@ public class AgeCategorizer_Activity {
 
     public static void categorizeAge(int age) {
 
+        boolean hasSeniorID = false;
         String category = "";
+        String discount = "";
 
         if (age < 0 || age > 100) {
             System.out.println("Age: " + age);
@@ -45,8 +47,20 @@ public class AgeCategorizer_Activity {
             category = "Baby";
         }
 
+        //Nested If Statement
+        if (hasSeniorID) {
+            discount = "20% Senior Discount";
+        } else {
+            discount = "No discount (Senior ID Required)";
+        }
+
         System.out.println("Age: " + age);
         System.out.println("Category: " + category);
+        if (category.equals("Senior")) {
+            System.out.println("Discount: " + discount);
+        }
         System.out.println("=========================================");
+
+
     }
 }
