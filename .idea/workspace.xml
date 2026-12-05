@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s05/activity/AgeCategorizer_Activity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s05/activity/AgeCategorizer_Activity.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,61 +24,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000001540604628" />
-      <entry key="MS500" value="1.0434048482298264" />
-      <entry key="S2" value="1.46336036472309" />
-      <entry key="S5" value="2.0605628519505057" />
-      <entry key="S10" value="3.255112923218854" />
-      <entry key="S30" value="7.04876495917435" />
-      <entry key="S60" value="10.379715598122932" />
-      <entry key="M2" value="14.191031163353879" />
-      <entry key="M5" value="21.529906703389027" />
-      <entry key="M10" value="30.84264037610933" />
-      <entry key="M15" value="39.238177509402725" />
-      <entry key="M30" value="62.19831947131113" />
-      <entry key="H1" value="103.62967764183526" />
-      <entry key="H2" value="179.23337873983152" />
-      <entry key="H4" value="277.0809256054818" />
-      <entry key="D1" value="442.10739252968017" />
-      <entry key="W1" value="483.58780999873545" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000042740969" />
+      <entry key="S60" value="1.0000654200436525" />
+      <entry key="M2" value="1.0088654613427885" />
+      <entry key="M5" value="1.5177519482674162" />
+      <entry key="M10" value="5.5737722919048664" />
+      <entry key="M15" value="12.8043629285968" />
+      <entry key="M30" value="39.844725655691896" />
+      <entry key="H1" value="90.92305689702067" />
+      <entry key="H2" value="176.98036955971264" />
+      <entry key="H4" value="290.3948571130368" />
+      <entry key="D1" value="494.62633223703574" />
+      <entry key="W1" value="548.3157696954636" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.5365038748610842E-183" />
-      <entry key="MS500" value="3.0258479865484153E-37" />
-      <entry key="S2" value="7.416718171026946E-10" />
-      <entry key="S5" value="2.228870147618789E-4" />
-      <entry key="S10" value="0.014934805318534056" />
-      <entry key="S30" value="0.26396355725911513" />
-      <entry key="S60" value="0.6522722509514981" />
-      <entry key="M2" value="1.3697268671638676" />
-      <entry key="M5" value="3.1643572289282287" />
-      <entry key="M10" value="5.392099651131448" />
-      <entry key="M15" value="7.499351498877986" />
-      <entry key="M30" value="13.178367047559314" />
-      <entry key="H1" value="21.54454041456932" />
-      <entry key="H2" value="33.29811519535607" />
-      <entry key="H4" value="46.6430825835731" />
-      <entry key="D1" value="67.85085588017174" />
-      <entry key="W1" value="73.07027876548621" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.564473569434113E-148" />
+      <entry key="S5" value="1.2466076050981742E-59" />
+      <entry key="S10" value="4.879257385313302E-30" />
+      <entry key="S30" value="2.6781083370791346E-10" />
+      <entry key="S60" value="2.328000233191058E-5" />
+      <entry key="M2" value="0.007436952724181568" />
+      <entry key="M5" value="0.3424780716732647" />
+      <entry key="M10" value="1.8524264748560186" />
+      <entry key="M15" value="3.865369420522182" />
+      <entry key="M30" value="10.277854062674203" />
+      <entry key="H1" value="21.092553522975056" />
+      <entry key="H2" value="36.23188994380264" />
+      <entry key="H4" value="53.37629263073086" />
+      <entry key="D1" value="81.5695499583628" />
+      <entry key="W1" value="88.7180602466225" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.06606364041769491" />
-      <entry key="MS500" value="0.6071785001731488" />
-      <entry key="S2" value="1.282985771104662" />
-      <entry key="S5" value="1.9685577766246458" />
-      <entry key="S10" value="3.2061691382356163" />
-      <entry key="S30" value="7.262992885594407" />
-      <entry key="S60" value="10.991879521543371" />
-      <entry key="M2" value="15.529044214597171" />
-      <entry key="M5" value="24.66984116434771" />
-      <entry key="M10" value="36.215064377447725" />
-      <entry key="M15" value="46.71994222091985" />
-      <entry key="M30" value="75.36166468164932" />
-      <entry key="H1" value="125.16149892984485" />
-      <entry key="H2" value="212.52116037090397" />
-      <entry key="H4" value="323.71653019980556" />
-      <entry key="D1" value="509.9563846416306" />
-      <entry key="W1" value="556.6578007303241" />
+      <entry key="MS100" value="0.005410583859808297" />
+      <entry key="MS500" value="0.3520860567280201" />
+      <entry key="S2" value="0.7703040950353737" />
+      <entry key="S5" value="0.9008757210112743" />
+      <entry key="S10" value="0.9491447313298822" />
+      <entry key="S30" value="0.9827524814373667" />
+      <entry key="S60" value="0.9914266108200891" />
+      <entry key="M2" value="1.0118845332314403" />
+      <entry key="M5" value="1.8571583867313712" />
+      <entry key="M10" value="7.421038953650181" />
+      <entry key="M15" value="16.662515489410044" />
+      <entry key="M30" value="50.11223213878334" />
+      <entry key="H1" value="112.00417278208022" />
+      <entry key="H2" value="213.20175424867003" />
+      <entry key="H4" value="343.76305215639525" />
+      <entry key="D1" value="576.1937331591217" />
+      <entry key="W1" value="637.0334936918435" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -100,6 +99,8 @@
     "Application.ForLoopStatement.executor": "Run",
     "Application.IfStatement.executor": "Run",
     "Application.LogicalOperator.executor": "Run",
+    "Application.MultiplicationTableScanner_Activity.executor": "Run",
+    "Application.MultiplicationTablesNested_Activity.executor": "Run",
     "Application.NestedForLoopStatement.executor": "Run",
     "Application.Operator_Activity.executor": "Run",
     "Application.SwitchStatement.executor": "Run",
@@ -123,20 +124,7 @@
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.NestedForLoopStatement">
-    <configuration name="AtmMenu" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s06.discussion.AtmMenu" />
-      <module name="indiv-tejada-lauren" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.joysistvi.s06.discussion.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="Application.MultiplicationTablesNested_Activity">
     <configuration name="DoWhileLoopStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s07.discussion.DoWhileLoopStatement" />
       <module name="indiv-tejada-lauren" />
@@ -150,12 +138,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ForLoopStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s07.discussion.ForLoopStatement" />
+    <configuration name="MultiplicationTableScanner_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s07.activity.MultiplicationTableScanner_Activity" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s07.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s07.activity.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MultiplicationTablesNested_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s07.activity.MultiplicationTablesNested_Activity" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s07.activity.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -191,11 +192,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.MultiplicationTablesNested_Activity" />
+        <item itemvalue="Application.MultiplicationTableScanner_Activity" />
         <item itemvalue="Application.NestedForLoopStatement" />
         <item itemvalue="Application.DoWhileLoopStatement" />
         <item itemvalue="Application.WhileLoopStatement" />
-        <item itemvalue="Application.ForLoopStatement" />
-        <item itemvalue="Application.AtmMenu" />
       </list>
     </recent_temporary>
   </component>
