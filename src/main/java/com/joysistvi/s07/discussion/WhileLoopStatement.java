@@ -40,6 +40,7 @@ public class WhileLoopStatement {
         scanner.close();
 
 
+
         /*int count = 1;
 
         while (true) {

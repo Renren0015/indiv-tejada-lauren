@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s07/discussion/WhileLoopStatement.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s07/discussion/WhileLoopStatement.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,59 +27,59 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000042740969" />
-      <entry key="S60" value="1.0000654200436525" />
-      <entry key="M2" value="1.0088654613427885" />
-      <entry key="M5" value="1.5177519482674162" />
-      <entry key="M10" value="5.5737722919048664" />
-      <entry key="M15" value="12.8043629285968" />
-      <entry key="M30" value="39.844725655691896" />
-      <entry key="H1" value="90.92305689702067" />
-      <entry key="H2" value="176.98036955971264" />
-      <entry key="H4" value="290.3948571130368" />
-      <entry key="D1" value="494.62633223703574" />
-      <entry key="W1" value="548.3157696954636" />
+      <entry key="S2" value="1.0000000017557449" />
+      <entry key="S5" value="1.0005692384205447" />
+      <entry key="S10" value="1.0452099793149603" />
+      <entry key="S30" value="2.1080616260469514" />
+      <entry key="S60" value="4.202661422485999" />
+      <entry key="M2" value="7.941850247015054" />
+      <entry key="M5" value="16.193767309440975" />
+      <entry key="M10" value="25.22565927524698" />
+      <entry key="M15" value="32.08301351294682" />
+      <entry key="M30" value="50.730058554230624" />
+      <entry key="H1" value="92.36514798805054" />
+      <entry key="H2" value="176.26488071649666" />
+      <entry key="H4" value="300.18296924985805" />
+      <entry key="D1" value="549.3971317568961" />
+      <entry key="W1" value="619.2377122503095" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.564473569434113E-148" />
-      <entry key="S5" value="1.2466076050981742E-59" />
-      <entry key="S10" value="4.879257385313302E-30" />
-      <entry key="S30" value="2.6781083370791346E-10" />
-      <entry key="S60" value="2.328000233191058E-5" />
-      <entry key="M2" value="0.007436952724181568" />
-      <entry key="M5" value="0.3424780716732647" />
-      <entry key="M10" value="1.8524264748560186" />
-      <entry key="M15" value="3.865369420522182" />
-      <entry key="M30" value="10.277854062674203" />
-      <entry key="H1" value="21.092553522975056" />
-      <entry key="H2" value="36.23188994380264" />
-      <entry key="H4" value="53.37629263073086" />
-      <entry key="D1" value="81.5695499583628" />
-      <entry key="W1" value="88.7180602466225" />
+      <entry key="MS500" value="1.1307757305322898E-93" />
+      <entry key="S2" value="5.798879973252151E-24" />
+      <entry key="S5" value="5.073850764037149E-10" />
+      <entry key="S10" value="2.2534360721008407E-5" />
+      <entry key="S30" value="0.0321443673241264" />
+      <entry key="S60" value="0.2749915337827404" />
+      <entry key="M2" value="1.0130875971373832" />
+      <entry key="M5" value="3.0448519338254703" />
+      <entry key="M10" value="5.902839357203171" />
+      <entry key="M15" value="8.29487785055939" />
+      <entry key="M30" value="14.428345174498089" />
+      <entry key="H1" value="25.519541658326972" />
+      <entry key="H2" value="43.086587329520064" />
+      <entry key="H4" value="64.46547884448754" />
+      <entry key="D1" value="102.1836752115392" />
+      <entry key="W1" value="112.18858286202767" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.005410583859808297" />
-      <entry key="MS500" value="0.3520860567280201" />
-      <entry key="S2" value="0.7703040950353737" />
-      <entry key="S5" value="0.9008757210112743" />
-      <entry key="S10" value="0.9491447313298822" />
-      <entry key="S30" value="0.9827524814373667" />
-      <entry key="S60" value="0.9914266108200891" />
-      <entry key="M2" value="1.0118845332314403" />
-      <entry key="M5" value="1.8571583867313712" />
-      <entry key="M10" value="7.421038953650181" />
-      <entry key="M15" value="16.662515489410044" />
-      <entry key="M30" value="50.11223213878334" />
-      <entry key="H1" value="112.00417278208022" />
-      <entry key="H2" value="213.20175424867003" />
-      <entry key="H4" value="343.76305215639525" />
-      <entry key="D1" value="576.1937331591217" />
-      <entry key="W1" value="637.0334936918435" />
+      <entry key="MS100" value="1.86560100966197E-5" />
+      <entry key="MS500" value="0.11328274228341678" />
+      <entry key="S2" value="0.5801508587287774" />
+      <entry key="S5" value="0.8048229863318787" />
+      <entry key="S10" value="0.9402474762388072" />
+      <entry key="S30" value="2.086750033507157" />
+      <entry key="S60" value="4.431234935753651" />
+      <entry key="M2" value="8.911963489118868" />
+      <entry key="M5" value="19.202088006055885" />
+      <entry key="M10" value="31.0970109529275" />
+      <entry key="M15" value="40.34907773916137" />
+      <entry key="M30" value="65.1343688898221" />
+      <entry key="H1" value="117.8650701616744" />
+      <entry key="H2" value="219.33591169417974" />
+      <entry key="H4" value="364.63713482115367" />
+      <entry key="D1" value="651.5778630347925" />
+      <entry key="W1" value="731.4258340603486" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -98,11 +99,13 @@
     "Application.DoWhileStatement.executor": "Run",
     "Application.ForLoopStatement.executor": "Run",
     "Application.IfStatement.executor": "Run",
+    "Application.JumpStatement.executor": "Run",
     "Application.LogicalOperator.executor": "Run",
     "Application.MultiplicationTableScanner_Activity.executor": "Run",
     "Application.MultiplicationTablesNested_Activity.executor": "Run",
     "Application.NestedForLoopStatement.executor": "Run",
     "Application.Operator_Activity.executor": "Run",
+    "Application.SingeDimensionArray.executor": "Run",
     "Application.SwitchStatement.executor": "Run",
     "Application.WhileLoopStatement.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -116,7 +119,10 @@
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.keymap"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -124,13 +130,13 @@
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MultiplicationTablesNested_Activity">
-    <configuration name="DoWhileLoopStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s07.discussion.DoWhileLoopStatement" />
+  <component name="RunManager" selected="Application.SingeDimensionArray">
+    <configuration name="JumpStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s08.discussion.JumpStatement" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s07.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s08.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -164,12 +170,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="NestedForLoopStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s07.discussion.NestedForLoopStatement" />
+    <configuration name="SingeDimensionArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s08.discussion.SingeDimensionArray" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s07.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s08.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -192,19 +198,19 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.MultiplicationTablesNested_Activity" />
-        <item itemvalue="Application.MultiplicationTableScanner_Activity" />
-        <item itemvalue="Application.NestedForLoopStatement" />
-        <item itemvalue="Application.DoWhileLoopStatement" />
+        <item itemvalue="Application.SingeDimensionArray" />
+        <item itemvalue="Application.JumpStatement" />
         <item itemvalue="Application.WhileLoopStatement" />
+        <item itemvalue="Application.MultiplicationTableScanner_Activity" />
+        <item itemvalue="Application.MultiplicationTablesNested_Activity" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.58" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.58" />
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.13037.15" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.13037.15" />
       </set>
     </attachedChunks>
   </component>
