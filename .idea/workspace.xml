@@ -25,60 +25,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000146027807177" />
-      <entry key="S2" value="1.108152903267271" />
-      <entry key="S5" value="1.7597326608322996" />
-      <entry key="S10" value="2.497248762769203" />
-      <entry key="S30" value="3.454481818572991" />
-      <entry key="S60" value="4.0586149109047085" />
-      <entry key="M2" value="5.221327329864117" />
-      <entry key="M5" value="12.031749473339055" />
-      <entry key="M10" value="29.87933328132571" />
-      <entry key="M15" value="47.473144852655146" />
-      <entry key="M30" value="87.3831626605886" />
-      <entry key="H1" value="144.4939053351696" />
-      <entry key="H2" value="238.09186899749392" />
-      <entry key="H4" value="372.1513384459116" />
-      <entry key="D1" value="648.9707500005051" />
-      <entry key="W1" value="728.4057919865792" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.000000000000001" />
+      <entry key="S30" value="1.0000102328438365" />
+      <entry key="S60" value="1.003199198277559" />
+      <entry key="M2" value="1.0578146164161124" />
+      <entry key="M5" value="1.507036999034466" />
+      <entry key="M10" value="2.7810766020410993" />
+      <entry key="M15" value="4.201634541176444" />
+      <entry key="M30" value="9.229309298960313" />
+      <entry key="H1" value="31.9680626927797" />
+      <entry key="H2" value="110.80044573493407" />
+      <entry key="H4" value="275.98086136732496" />
+      <entry key="D1" value="769.8621154741398" />
+      <entry key="W1" value="946.8502985282046" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.0901543885359E-310" />
-      <entry key="MS500" value="1.384669706819016E-62" />
-      <entry key="S2" value="3.43033510476854E-16" />
-      <entry key="S5" value="6.518304118832636E-7" />
-      <entry key="S10" value="8.073601500466063E-4" />
-      <entry key="S30" value="0.09311770082205444" />
-      <entry key="S60" value="0.30663664705396176" />
-      <entry key="M2" value="0.596789947011813" />
-      <entry key="M5" value="1.2294871968304024" />
-      <entry key="M10" value="2.3263026271106284" />
-      <entry key="M15" value="3.7433257929566173" />
-      <entry key="M30" value="8.885008999596016" />
-      <entry key="H1" value="19.727410554025138" />
-      <entry key="H2" value="38.11679772127823" />
-      <entry key="H4" value="61.45703357420751" />
-      <entry key="D1" value="104.25986702627722" />
-      <entry key="W1" value="115.88478092662166" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.316835518727164E-176" />
+      <entry key="S10" value="2.3936794062908246E-88" />
+      <entry key="S30" value="1.448172437701191E-29" />
+      <entry key="S60" value="7.527184117809935E-15" />
+      <entry key="M2" value="1.7352086087567217E-7" />
+      <entry key="M5" value="0.004721164971320931" />
+      <entry key="M10" value="0.14845549019183574" />
+      <entry key="M15" value="0.47746861271752405" />
+      <entry key="M30" value="1.7583082888897457" />
+      <entry key="H1" value="5.348610035303745" />
+      <entry key="H2" value="16.332093234608887" />
+      <entry key="H4" value="40.571011419120346" />
+      <entry key="D1" value="114.00217729086725" />
+      <entry key="W1" value="140.00370002260544" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.7626088812530466E-4" />
-      <entry key="MS500" value="0.17752773935386681" />
-      <entry key="S2" value="0.7566866430026311" />
-      <entry key="S5" value="1.599328608151749" />
-      <entry key="S10" value="2.413351644958823" />
-      <entry key="S30" value="3.506278886128816" />
-      <entry key="S60" value="4.3289071164123865" />
-      <entry key="M2" value="5.788074745533269" />
-      <entry key="M5" value="13.237377999295663" />
-      <entry key="M10" value="32.18480069387353" />
-      <entry key="M15" value="51.19648607900187" />
-      <entry key="M30" value="96.24885532329604" />
-      <entry key="H1" value="164.20340127736054" />
-      <entry key="H2" value="276.1933602945128" />
-      <entry key="H4" value="433.5967712918985" />
-      <entry key="D1" value="753.2274720902267" />
-      <entry key="W1" value="844.2900763872836" />
+      <entry key="MS100" value="4.61827106751123E-9" />
+      <entry key="MS500" value="0.021522656974736522" />
+      <entry key="S2" value="0.3830222216597479" />
+      <entry key="S5" value="0.6812234483971469" />
+      <entry key="S10" value="0.8253626163070075" />
+      <entry key="S30" value="0.9380358691687236" />
+      <entry key="S60" value="0.9716402984691934" />
+      <entry key="M2" value="1.041264399903031" />
+      <entry key="M5" value="1.5036064976866927" />
+      <entry key="M10" value="2.9240305148590293" />
+      <entry key="M15" value="4.674394541958028" />
+      <entry key="M30" value="10.98316395520518" />
+      <entry key="H1" value="37.30979252900186" />
+      <entry key="H2" value="127.12236231096351" />
+      <entry key="H4" value="316.54081033245524" />
+      <entry key="D1" value="883.8599011742372" />
+      <entry key="W1" value="1086.8532500657348" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -90,53 +90,54 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AgeCategorizer_Activity.executor": "Run",
-    "Application.AtmMenu.executor": "Run",
-    "Application.DoWhileLoopStatement.executor": "Run",
-    "Application.DoWhileStatement.executor": "Run",
-    "Application.ForLoopStatement.executor": "Run",
-    "Application.IfStatement.executor": "Run",
-    "Application.JumpStatement.executor": "Run",
-    "Application.LogicalOperator.executor": "Run",
-    "Application.MultiplicationTableScanner_Activity.executor": "Run",
-    "Application.MultiplicationTablesNested_Activity.executor": "Run",
-    "Application.NestedForLoopStatement.executor": "Run",
-    "Application.Operator_Activity.executor": "Run",
-    "Application.SingeDimensionArray.executor": "Run",
-    "Application.SingleDimensionalArray_Activity.executor": "Run",
-    "Application.SwitchStatement.executor": "Run",
-    "Application.WhileLoopStatement.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.jshint": "",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.keymap"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AgeCategorizer_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AtmMenu.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DecisionMaking_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DoWhileLoopStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DoWhileStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ForLoopStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IfStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JumpStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LogicalOperator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MultiplicationTableScanner_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MultiplicationTablesNested_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NestedForLoopStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Operator_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingeDimensionArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleDimensionalArray_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SwitchStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WhileLoopStatement.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.SingleDimensionalArray_Activity">
-    <configuration name="JumpStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s08.discussion.JumpStatement" />
+  <component name="RunManager" selected="Application.DecisionMaking_Activity">
+    <configuration name="DecisionMaking_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s06.activity.DecisionMaking_Activity" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s08.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s06.activity.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -144,12 +145,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MultiplicationTableScanner_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s07.activity.MultiplicationTableScanner_Activity" />
+    <configuration name="JumpStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s08.discussion.JumpStatement" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s07.activity.*" />
+          <option name="PATTERN" value="com.joysistvi.s08.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -198,11 +199,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.DecisionMaking_Activity" />
+        <item itemvalue="Application.WhileLoopStatement" />
         <item itemvalue="Application.SingleDimensionalArray_Activity" />
         <item itemvalue="Application.SingeDimensionArray" />
         <item itemvalue="Application.JumpStatement" />
-        <item itemvalue="Application.WhileLoopStatement" />
-        <item itemvalue="Application.MultiplicationTableScanner_Activity" />
       </list>
     </recent_temporary>
   </component>
