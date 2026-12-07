@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s09/discussion/MultiDimensionalArray.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s09/discussion/MultiDimensionalArray.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,61 +24,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.000000000000001" />
-      <entry key="S30" value="1.0000102328438365" />
-      <entry key="S60" value="1.003199198277559" />
-      <entry key="M2" value="1.0578146164161124" />
-      <entry key="M5" value="1.507036999034466" />
-      <entry key="M10" value="2.7810766020410993" />
-      <entry key="M15" value="4.201634541176444" />
-      <entry key="M30" value="9.229309298960313" />
-      <entry key="H1" value="31.9680626927797" />
-      <entry key="H2" value="110.80044573493407" />
-      <entry key="H4" value="275.98086136732496" />
-      <entry key="D1" value="769.8621154741398" />
-      <entry key="W1" value="946.8502985282046" />
+      <entry key="MS100" value="1.0003804514549124" />
+      <entry key="MS500" value="1.2070426653336364" />
+      <entry key="S2" value="1.6745512671698495" />
+      <entry key="S5" value="1.854291366344688" />
+      <entry key="S10" value="1.9246889500873157" />
+      <entry key="S30" value="2.158532837085634" />
+      <entry key="S60" value="3.1918606344817033" />
+      <entry key="M2" value="5.876903992159825" />
+      <entry key="M5" value="11.052750653008504" />
+      <entry key="M10" value="15.052638650989376" />
+      <entry key="M15" value="17.557651758450756" />
+      <entry key="M30" value="23.63687976855794" />
+      <entry key="H1" value="45.49703729902186" />
+      <entry key="H2" value="121.87837412431448" />
+      <entry key="H4" value="285.5503031676374" />
+      <entry key="D1" value="783.9573693996465" />
+      <entry key="W1" value="964.1639326521574" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="2.316835518727164E-176" />
-      <entry key="S10" value="2.3936794062908246E-88" />
-      <entry key="S30" value="1.448172437701191E-29" />
-      <entry key="S60" value="7.527184117809935E-15" />
-      <entry key="M2" value="1.7352086087567217E-7" />
-      <entry key="M5" value="0.004721164971320931" />
-      <entry key="M10" value="0.14845549019183574" />
-      <entry key="M15" value="0.47746861271752405" />
-      <entry key="M30" value="1.7583082888897457" />
-      <entry key="H1" value="5.348610035303745" />
-      <entry key="H2" value="16.332093234608887" />
-      <entry key="H4" value="40.571011419120346" />
-      <entry key="D1" value="114.00217729086725" />
-      <entry key="W1" value="140.00370002260544" />
+      <entry key="S5" value="3.5786692963939222E-214" />
+      <entry key="S10" value="2.974946539285365E-107" />
+      <entry key="S30" value="7.226999172066715E-36" />
+      <entry key="S60" value="5.3174253650182946E-18" />
+      <entry key="M2" value="4.611966303105523E-9" />
+      <entry key="M5" value="0.0011062746199462857" />
+      <entry key="M10" value="0.07186263701838419" />
+      <entry key="M15" value="0.294362682498152" />
+      <entry key="M30" value="1.3805876545986444" />
+      <entry key="H1" value="4.739422389894486" />
+      <entry key="H2" value="15.37390138675604" />
+      <entry key="H4" value="39.36288803501368" />
+      <entry key="D1" value="113.4292339972955" />
+      <entry key="W1" value="139.90296574069023" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.61827106751123E-9" />
-      <entry key="MS500" value="0.021522656974736522" />
-      <entry key="S2" value="0.3830222216597479" />
-      <entry key="S5" value="0.6812234483971469" />
-      <entry key="S10" value="0.8253626163070075" />
-      <entry key="S30" value="0.9380358691687236" />
-      <entry key="S60" value="0.9716402984691934" />
-      <entry key="M2" value="1.041264399903031" />
-      <entry key="M5" value="1.5036064976866927" />
-      <entry key="M10" value="2.9240305148590293" />
-      <entry key="M15" value="4.674394541958028" />
-      <entry key="M30" value="10.98316395520518" />
-      <entry key="H1" value="37.30979252900186" />
-      <entry key="H2" value="127.12236231096351" />
-      <entry key="H4" value="316.54081033245524" />
-      <entry key="D1" value="883.8599011742372" />
-      <entry key="W1" value="1086.8532500657348" />
+      <entry key="MS100" value="0.09473238495713747" />
+      <entry key="MS500" value="0.663940116178179" />
+      <entry key="S2" value="1.3354256073429502" />
+      <entry key="S5" value="1.6783302424682263" />
+      <entry key="S10" value="1.8281362799900465" />
+      <entry key="S30" value="2.113004238592313" />
+      <entry key="S60" value="3.14334986592833" />
+      <entry key="M2" value="5.8248073620503575" />
+      <entry key="M5" value="11.013834371426421" />
+      <entry key="M10" value="15.09776802082257" />
+      <entry key="M15" value="17.831703162483155" />
+      <entry key="M30" value="25.004509916548223" />
+      <entry key="H1" value="50.22542797018752" />
+      <entry key="H2" value="137.2401750024055" />
+      <entry key="H4" value="324.90118410445524" />
+      <entry key="D1" value="897.3820196195289" />
+      <entry key="W1" value="1104.0661197909076" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -113,6 +112,7 @@
     "Application.SingeDimensionArray.executor": "Run",
     "Application.SingleDimensionalArray_Activity.executor": "Run",
     "Application.StringClass.executor": "Run",
+    "Application.StringMethods_Activity.executor": "Run",
     "Application.SwitchStatement.executor": "Run",
     "Application.WhileLoopStatement.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -122,7 +122,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren",
+    "last_opened_file_path": "C:/Users/RenRen/Documents/b526/indiv-tejada-lauren",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
@@ -137,7 +137,7 @@
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.GradesAverageReport_Activity">
+  <component name="RunManager" selected="Application.StringMethods_Activity">
     <configuration name="GradesAverageReport_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s09.activity.GradesAverageReport_Activity" />
       <module name="indiv-tejada-lauren" />
@@ -177,19 +177,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MultiDimensionalArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s09.discussion.MultiDimensionalArray" />
-      <module name="indiv-tejada-lauren" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.joysistvi.s09.discussion.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="StringClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s10.discussion.StringClass" />
       <module name="indiv-tejada-lauren" />
@@ -203,21 +190,34 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="StringMethods_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s10.activity.StringMethods_Activity" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s10.activity.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.StringMethods_Activity" />
         <item itemvalue="Application.GradesAverageReport_Activity" />
         <item itemvalue="Application.StringClass" />
         <item itemvalue="Application.GradesGenerator" />
         <item itemvalue="Application.JaggedArray" />
-        <item itemvalue="Application.MultiDimensionalArray" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.13037.15" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.13037.15" />
       </set>
     </attachedChunks>
   </component>
