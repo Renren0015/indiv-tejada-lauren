@@ -90,48 +90,50 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.AgeCategorizer_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AtmMenu.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DecisionMaking_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DoWhileLoopStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DoWhileStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ForLoopStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IfStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.JumpStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LogicalOperator.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultiplicationTableScanner_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultiplicationTablesNested_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NestedForLoopStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Operator_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SingeDimensionArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SingleDimensionalArray_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SwitchStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.WhileLoopStatement.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AgeCategorizer_Activity.executor": "Run",
+    "Application.AtmMenu.executor": "Run",
+    "Application.DecisionMaking_Activity.executor": "Run",
+    "Application.DoWhileLoopStatement.executor": "Run",
+    "Application.DoWhileStatement.executor": "Run",
+    "Application.ForLoopStatement.executor": "Run",
+    "Application.IfStatement.executor": "Run",
+    "Application.JaggedArray.executor": "Run",
+    "Application.JumpStatement.executor": "Run",
+    "Application.LogicalOperator.executor": "Run",
+    "Application.MultiDimensionalArray.executor": "Run",
+    "Application.MultiplicationTableScanner_Activity.executor": "Run",
+    "Application.MultiplicationTablesNested_Activity.executor": "Run",
+    "Application.NestedForLoopStatement.executor": "Run",
+    "Application.Operator_Activity.executor": "Run",
+    "Application.SingeDimensionArray.executor": "Run",
+    "Application.SingleDimensionalArray_Activity.executor": "Run",
+    "Application.SwitchStatement.executor": "Run",
+    "Application.WhileLoopStatement.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.DecisionMaking_Activity">
+  <component name="RunManager" selected="Application.JaggedArray">
     <configuration name="DecisionMaking_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s06.activity.DecisionMaking_Activity" />
       <module name="indiv-tejada-lauren" />
@@ -145,12 +147,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="JumpStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s08.discussion.JumpStatement" />
+    <configuration name="JaggedArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s09.discussion.JaggedArray" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s08.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s09.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -158,12 +160,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SingeDimensionArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s08.discussion.SingeDimensionArray" />
+    <configuration name="MultiDimensionalArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s09.discussion.MultiDimensionalArray" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s08.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s09.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -199,19 +201,19 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.JaggedArray" />
+        <item itemvalue="Application.MultiDimensionalArray" />
         <item itemvalue="Application.DecisionMaking_Activity" />
         <item itemvalue="Application.WhileLoopStatement" />
         <item itemvalue="Application.SingleDimensionalArray_Activity" />
-        <item itemvalue="Application.SingeDimensionArray" />
-        <item itemvalue="Application.JumpStatement" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.13037.15" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.13037.15" />
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
       </set>
     </attachedChunks>
   </component>
