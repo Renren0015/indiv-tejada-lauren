@@ -7,6 +7,7 @@
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s10/activity/StringMethods_Activity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s10/activity/StringMethods_Activity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s10/discussion/StringClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s10/discussion/StringClass.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -105,6 +106,8 @@
     "Application.JaggedArray.executor": "Run",
     "Application.JumpStatement.executor": "Run",
     "Application.LogicalOperator.executor": "Run",
+    "Application.LoginProgram.executor": "Run",
+    "Application.LoginProgram_Activity.executor": "Run",
     "Application.MultiDimensionalArray.executor": "Run",
     "Application.MultiplicationTableScanner_Activity.executor": "Run",
     "Application.MultiplicationTablesNested_Activity.executor": "Run",
@@ -138,7 +141,7 @@
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.StringMethods_Activity">
+  <component name="RunManager" selected="Application.StringClass">
     <configuration name="GradesAverageReport_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s09.activity.GradesAverageReport_Activity" />
       <module name="indiv-tejada-lauren" />
@@ -152,12 +155,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="GradesGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s09.discussion.GradesGenerator" />
+    <configuration name="LoginProgram" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s10.discussion.LoginProgram" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s09.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s10.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -165,12 +168,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="JaggedArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s09.discussion.JaggedArray" />
+    <configuration name="LoginProgram_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s10.activity.LoginProgram_Activity" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s09.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s10.activity.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -206,11 +209,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.StringClass" />
+        <item itemvalue="Application.LoginProgram" />
+        <item itemvalue="Application.LoginProgram_Activity" />
         <item itemvalue="Application.StringMethods_Activity" />
         <item itemvalue="Application.GradesAverageReport_Activity" />
-        <item itemvalue="Application.StringClass" />
-        <item itemvalue="Application.GradesGenerator" />
-        <item itemvalue="Application.JaggedArray" />
       </list>
     </recent_temporary>
   </component>
