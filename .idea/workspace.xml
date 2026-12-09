@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s11/discussion/LoadRegistrationCLI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s11/discussion/LoadRegistrationCLI.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -107,21 +107,25 @@
     "Application.JavaMethod.executor": "Run",
     "Application.JumpStatement.executor": "Run",
     "Application.LoadRegistrationCLI.executor": "Run",
+    "Application.LoadRegistrationCLI_Activity.executor": "Run",
     "Application.LogicalOperator.executor": "Run",
     "Application.LoginDashboard.executor": "Run",
     "Application.LoginProgram.executor": "Run",
     "Application.LoginProgram_Activity.executor": "Run",
     "Application.MathMethods_Activity.executor": "Run",
+    "Application.MethodPractice_MyActivity.executor": "Run",
     "Application.MultiDimensionalArray.executor": "Run",
     "Application.MultiplicationTableScanner_Activity.executor": "Run",
     "Application.MultiplicationTablesNested_Activity.executor": "Run",
     "Application.NestedForLoopStatement.executor": "Run",
     "Application.Operator_Activity.executor": "Run",
+    "Application.RelationalOperator.executor": "Run",
     "Application.SingeDimensionArray.executor": "Run",
     "Application.SingleDimensionalArray_Activity.executor": "Run",
     "Application.StringClass.executor": "Run",
     "Application.StringMethods_Activity.executor": "Run",
     "Application.SwitchStatement.executor": "Run",
+    "Application.TernaryOperator.executor": "Run",
     "Application.VoidReturnType.executor": "Run",
     "Application.WhileLoopStatement.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -146,20 +150,7 @@
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.LoadRegistrationCLI">
-    <configuration name="JavaMethod" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.discussion.JavaMethod" />
-      <module name="indiv-tejada-lauren" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.joysistvi.s11.discussion.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="Application.LoadRegistrationCLI_Activity">
     <configuration name="LoadRegistrationCLI" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.discussion.LoadRegistrationCLI" />
       <module name="indiv-tejada-lauren" />
@@ -173,21 +164,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LoginDashboard" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.discussion.LoginDashboard" />
-      <module name="indiv-tejada-lauren" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.joysistvi.s11.discussion.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="MathMethods_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.activity.MathMethods_Activity" />
+    <configuration name="LoadRegistrationCLI_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.activity.LoadRegistrationCLI_Activity" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
@@ -199,12 +177,38 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MethodReturnType" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.discussion.MethodReturnType" />
+    <configuration name="MethodPractice_MyActivity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.activity.MethodPractice_MyActivity" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s11.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s11.activity.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RelationalOperator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s04.discussion.RelationalOperator" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s04.discussion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TernaryOperator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s04.discussion.TernaryOperator" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s04.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -214,11 +218,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.LoadRegistrationCLI_Activity" />
+        <item itemvalue="Application.MethodPractice_MyActivity" />
+        <item itemvalue="Application.TernaryOperator" />
+        <item itemvalue="Application.RelationalOperator" />
         <item itemvalue="Application.LoadRegistrationCLI" />
-        <item itemvalue="Application.LoginDashboard" />
-        <item itemvalue="Application.MethodReturnType" />
-        <item itemvalue="Application.JavaMethod" />
-        <item itemvalue="Application.MathMethods_Activity" />
       </list>
     </recent_temporary>
   </component>
@@ -242,5 +246,16 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/joysistvi/s11/activity/LoadRegistrationCLI_Activity.java</url>
+          <line>9</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
