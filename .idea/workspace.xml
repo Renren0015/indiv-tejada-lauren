@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -94,6 +95,7 @@
   "keyToString": {
     "Application.AgeCategorizer_Activity.executor": "Run",
     "Application.AtmMenu.executor": "Run",
+    "Application.AtmMenuMethod.executor": "Run",
     "Application.DecisionMaking_Activity.executor": "Run",
     "Application.DoWhileLoopStatement.executor": "Run",
     "Application.DoWhileStatement.executor": "Run",
@@ -102,8 +104,11 @@
     "Application.GradesGenerator.executor": "Run",
     "Application.IfStatement.executor": "Run",
     "Application.JaggedArray.executor": "Run",
+    "Application.JavaMethod.executor": "Run",
     "Application.JumpStatement.executor": "Run",
+    "Application.LoadRegistrationCLI.executor": "Run",
     "Application.LogicalOperator.executor": "Run",
+    "Application.LoginDashboard.executor": "Run",
     "Application.LoginProgram.executor": "Run",
     "Application.LoginProgram_Activity.executor": "Run",
     "Application.MathMethods_Activity.executor": "Run",
@@ -117,6 +122,7 @@
     "Application.StringClass.executor": "Run",
     "Application.StringMethods_Activity.executor": "Run",
     "Application.SwitchStatement.executor": "Run",
+    "Application.VoidReturnType.executor": "Run",
     "Application.WhileLoopStatement.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -140,13 +146,13 @@
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MathMethods_Activity">
-    <configuration name="LoginProgram" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s10.discussion.LoginProgram" />
+  <component name="RunManager" selected="Application.LoadRegistrationCLI">
+    <configuration name="JavaMethod" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.discussion.JavaMethod" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s10.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s11.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -154,12 +160,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LoginProgram_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s10.activity.LoginProgram_Activity" />
+    <configuration name="LoadRegistrationCLI" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.discussion.LoadRegistrationCLI" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s10.activity.*" />
+          <option name="PATTERN" value="com.joysistvi.s11.discussion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoginDashboard" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.discussion.LoginDashboard" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s11.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -180,25 +199,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StringClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s10.discussion.StringClass" />
+    <configuration name="MethodReturnType" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s11.discussion.MethodReturnType" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s10.discussion.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="StringMethods_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s10.activity.StringMethods_Activity" />
-      <module name="indiv-tejada-lauren" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.joysistvi.s10.activity.*" />
+          <option name="PATTERN" value="com.joysistvi.s11.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -208,11 +214,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.LoadRegistrationCLI" />
+        <item itemvalue="Application.LoginDashboard" />
+        <item itemvalue="Application.MethodReturnType" />
+        <item itemvalue="Application.JavaMethod" />
         <item itemvalue="Application.MathMethods_Activity" />
-        <item itemvalue="Application.StringClass" />
-        <item itemvalue="Application.LoginProgram" />
-        <item itemvalue="Application.LoginProgram_Activity" />
-        <item itemvalue="Application.StringMethods_Activity" />
       </list>
     </recent_temporary>
   </component>
