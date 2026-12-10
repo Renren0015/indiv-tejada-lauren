@@ -3,7 +3,9 @@ package com.joysistvi.s11.discussion;
 import java.util.Scanner;
 
 public class LoadRegistrationCLI {
+
     public static void main(String[] args) {
+
         Scanner scanner = new Scanner(System.in);
 
         // 1. Dial the USSD Code
@@ -16,7 +18,6 @@ public class LoadRegistrationCLI {
             scanner.close();
             return;
         }
-
         // 2. Main Menu: Load Registration
         System.out.println("\n- Load Registration *");
         System.out.println("    [1] Go+");
