@@ -6,9 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s11/activity/LoadRegistrationCLI_Activity.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s11/activity/MethodPractice_MyActivity.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s11/discussion/LoadRegistrationCLI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s12/discussion/LoadRegistrationCLI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s12/activity/RegistrationSimulator_Activity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s12/activity/RegistrationSimulator_Activity.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
