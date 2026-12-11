@@ -12,6 +12,8 @@ public class VariableScope {
     static int age = 10; // static variable // global variable
 
     public static void main(String[] args) {
+        b(); // direct call
+
 
         float grade = 100.0f; // local variable
         // Instantiation Syntax
@@ -55,6 +57,28 @@ public class VariableScope {
             Runtime Exception
         */
     }
+
+    // Instance method vs. Static method
+
+    String fname;
+    void a(){
+
+    } // instance method
+
+    static void b(){
+
+    } // static method
+
+    void c(){
+        a();
+        System.out.println(fname);
+    }
+
+    /*
+    static property belongs to the class
+    instance property belongs to the instance
+    */
+
 
 
 }
