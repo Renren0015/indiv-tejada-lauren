@@ -5,8 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s14/discussion/Animal.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s13/discussion/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s13/discussion/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s01/discussion/SampleCode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s01/discussion/SampleCode.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -91,66 +92,69 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.AgeCategorizer_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AtmMenu.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AtmMenuMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Casting.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DecisionMaking_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DoWhileLoopStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DoWhileStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ForLoopStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GradesAverageReport_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GradesGenerator.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IfStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.JaggedArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.JavaMethod.executor&quot;: &quot;Run&quot;,
-    &quot;Application.JumpStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LoadRegistrationCLI.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LoadRegistrationCLI_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LogicalOperator.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LoginDashboard.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LoginProgram.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LoginProgram_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MathMethods_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MethodPractice_MyActivity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultiDimensionalArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultiplicationTableScanner_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultiplicationTablesNested_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NestedForLoopStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Operator_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Parsing.executor&quot;: &quot;Run&quot;,
-    &quot;Application.RegistrationSimulator_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.RelationalOperator.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SingeDimensionArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SingleDimensionalArray_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringClass.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringMethods_Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SwitchStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TernaryOperator.executor&quot;: &quot;Run&quot;,
-    &quot;Application.VariableScope.executor&quot;: &quot;Run&quot;,
-    &quot;Application.VoidReturnType.executor&quot;: &quot;Run&quot;,
-    &quot;Application.WhileLoopStatement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.com.joysistvi.s13.activity.Main.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AgeCategorizer_Activity.executor": "Run",
+    "Application.AtmMenu.executor": "Run",
+    "Application.AtmMenuMethod.executor": "Run",
+    "Application.Casting.executor": "Run",
+    "Application.DecisionMaking_Activity.executor": "Run",
+    "Application.DoWhileLoopStatement.executor": "Run",
+    "Application.DoWhileStatement.executor": "Run",
+    "Application.ForLoopStatement.executor": "Run",
+    "Application.GradesAverageReport_Activity.executor": "Run",
+    "Application.GradesGenerator.executor": "Run",
+    "Application.IfStatement.executor": "Run",
+    "Application.JaggedArray.executor": "Run",
+    "Application.JavaMethod.executor": "Run",
+    "Application.JumpStatement.executor": "Run",
+    "Application.LoadRegistrationCLI.executor": "Run",
+    "Application.LoadRegistrationCLI_Activity.executor": "Run",
+    "Application.LogicalOperator.executor": "Run",
+    "Application.LoginDashboard.executor": "Run",
+    "Application.LoginProgram.executor": "Run",
+    "Application.LoginProgram_Activity.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MathMethods_Activity.executor": "Run",
+    "Application.MethodPractice_MyActivity.executor": "Run",
+    "Application.MultiDimensionalArray.executor": "Run",
+    "Application.MultiplicationTableScanner_Activity.executor": "Run",
+    "Application.MultiplicationTablesNested_Activity.executor": "Run",
+    "Application.NestedForLoopStatement.executor": "Run",
+    "Application.Operator_Activity.executor": "Run",
+    "Application.Parsing.executor": "Run",
+    "Application.RegistrationSimulator_Activity.executor": "Run",
+    "Application.RelationalOperator.executor": "Run",
+    "Application.SampleCode.executor": "Run",
+    "Application.SingeDimensionArray.executor": "Run",
+    "Application.SingleDimensionalArray_Activity.executor": "Run",
+    "Application.StringClass.executor": "Run",
+    "Application.StringMethods_Activity.executor": "Run",
+    "Application.SwitchStatement.executor": "Run",
+    "Application.TernaryOperator.executor": "Run",
+    "Application.VariableScope.executor": "Run",
+    "Application.VoidReturnType.executor": "Run",
+    "Application.WhileLoopStatement.executor": "Run",
+    "Application.com.joysistvi.s13.activity.Main.executor": "Run",
+    "Application.com.joysistvi.s14.activity.Main.executor": "Run",
+    "Application.com.joysistvi.s14.discussion.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src" />
@@ -160,33 +164,7 @@
       <recent name="com.joysistvi.s11.discussion" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.com.joysistvi.s13.activity.Main">
-    <configuration name="Casting" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s12.discussion.Casting" />
-      <module name="indiv-tejada-lauren" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.joysistvi.s12.discussion.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="DecisionMaking_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s06.activity.DecisionMaking_Activity" />
-      <module name="indiv-tejada-lauren" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.joysistvi.s06.activity.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="Application.com.joysistvi.s14.activity.Main">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s13.discussion.Main" />
       <module name="indiv-tejada-lauren" />
@@ -200,12 +178,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="RegistrationSimulator_Activity" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s12.activity.RegistrationSimulator_Activity" />
+    <configuration name="SampleCode" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s01.discussion.SampleCode" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s12.activity.*" />
+          <option name="PATTERN" value="com.joysistvi.s01.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -226,13 +204,39 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="com.joysistvi.s14.activity.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s14.activity.Main" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s14.activity.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.joysistvi.s14.discussion.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s14.discussion.Main" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s14.discussion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.com.joysistvi.s14.activity.Main" />
+        <item itemvalue="Application.com.joysistvi.s14.discussion.Main" />
+        <item itemvalue="Application.SampleCode" />
         <item itemvalue="Application.com.joysistvi.s13.activity.Main" />
         <item itemvalue="Application.Main" />
-        <item itemvalue="Application.Casting" />
-        <item itemvalue="Application.RegistrationSimulator_Activity" />
-        <item itemvalue="Application.DecisionMaking_Activity" />
       </list>
     </recent_temporary>
   </component>
