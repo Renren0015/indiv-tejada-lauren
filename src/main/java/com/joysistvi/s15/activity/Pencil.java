@@ -21,7 +21,7 @@ public class Pencil extends Pen {
 
     @Override
     public void refill() {
-        System.out.println("Refilling the pencil lead.");
+        System.out.println("Replacing the pencil lead.");
     }
 
     @Override
