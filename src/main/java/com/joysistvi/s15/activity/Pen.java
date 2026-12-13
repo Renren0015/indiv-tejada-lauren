@@ -54,7 +54,7 @@ public class Pen {
     }
 
     public void prepareToWrite() {
-        System.out.println("Preparing the pen to write");
+        System.out.println("Preparing the pen to write.");
     }
 
     @Override
