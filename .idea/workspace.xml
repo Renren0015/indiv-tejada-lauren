@@ -5,10 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/discussion/Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/discussion/Cat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/discussion/Dog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/discussion/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Pen.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Pen.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Pencil.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Pencil.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,6 +20,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
@@ -141,6 +143,7 @@
     "Application.com.joysistvi.s14.activity.Main.executor": "Run",
     "Application.com.joysistvi.s14.discussion.Main.executor": "Run",
     "Application.com.joysistvi.s15.discussion.Main.executor": "Run",
+    "Application.com.joysistvi.s16.discussion.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -148,7 +151,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren/src/main/java/com/joysistvi/s15/activity",
+    "last_opened_file_path": "C:/Users/tejad/OneDrive/Documents/b526/indiv-tejada-lauren/src/main/java/com/joysistvi/s16/discussion",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
@@ -160,6 +163,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src\main\java\com\joysistvi\s16\discussion" />
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src\main\java\com\joysistvi\s15\activity" />
       <recent name="C:\Users\tejad\OneDrive\Documents\b526\indiv-tejada-lauren\src\main\java\com\joysistvi\s15\discussion" />
     </key>
@@ -171,7 +175,7 @@
       <recent name="com.joysistvi.s11.discussion" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="Application.com.joysistvi.s16.discussion.Main">
     <configuration name="JumpFunction" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s15.discussion.JumpFunction" />
       <module name="indiv-tejada-lauren" />
@@ -211,19 +215,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="com.joysistvi.s14.discussion.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s14.discussion.Main" />
-      <module name="indiv-tejada-lauren" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.joysistvi.s14.discussion.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="com.joysistvi.s15.discussion.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s15.discussion.Main" />
       <module name="indiv-tejada-lauren" />
@@ -237,13 +228,26 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="com.joysistvi.s16.discussion.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s16.discussion.Main" />
+      <module name="indiv-tejada-lauren" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.joysistvi.s16.discussion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.com.joysistvi.s16.discussion.Main" />
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.JumpFunction" />
         <item itemvalue="Application.com.joysistvi.s15.discussion.Main" />
         <item itemvalue="Application.com.joysistvi.s14.activity.Main" />
-        <item itemvalue="Application.com.joysistvi.s14.discussion.Main" />
       </list>
     </recent_temporary>
   </component>
