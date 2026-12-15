@@ -5,11 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Ballpen.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Marker.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Pen.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Pencil.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -20,8 +15,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -99,9 +94,13 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.AgeCategorizer_Activity.executor": "Run",
+    "Application.ArrayListCars.executor": "Run",
+    "Application.ArrayListColorGame.executor": "Run",
+    "Application.ArrayListStudent.executor": "Run",
     "Application.AtmMenu.executor": "Run",
     "Application.AtmMenuMethod.executor": "Run",
     "Application.Casting.executor": "Run",
+    "Application.ColorGame.executor": "Run",
     "Application.DecisionMaking_Activity.executor": "Run",
     "Application.DoWhileLoopStatement.executor": "Run",
     "Application.DoWhileStatement.executor": "Run",
@@ -137,6 +136,7 @@
     "Application.StringMethods_Activity.executor": "Run",
     "Application.SwitchStatement.executor": "Run",
     "Application.TernaryOperator.executor": "Run",
+    "Application.TodoManager.executor": "Run",
     "Application.VariableScope.executor": "Run",
     "Application.VoidReturnType.executor": "Run",
     "Application.WhileLoopStatement.executor": "Run",
@@ -146,6 +146,7 @@
     "Application.com.joysistvi.s15.discussion.Main.executor": "Run",
     "Application.com.joysistvi.s16.activity.Main.executor": "Run",
     "Application.com.joysistvi.s16.discussion.Main.executor": "Run",
+    "Application.com.joysistvi.s17.discussion.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -160,7 +161,7 @@
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -178,13 +179,13 @@
       <recent name="com.joysistvi.s11.discussion" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.com.joysistvi.s16.activity.Main">
-    <configuration name="JumpFunction" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s15.discussion.JumpFunction" />
+  <component name="RunManager" selected="Application.TodoManager">
+    <configuration name="ArrayListCars" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s17.discussion.ArrayListCars" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s15.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s17.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -192,12 +193,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s15.activity.Main" />
+    <configuration name="ArrayListColorGame" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s17.discussion.ArrayListColorGame" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s15.activity.*" />
+          <option name="PATTERN" value="com.joysistvi.s17.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -205,12 +206,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="com.joysistvi.s15.discussion.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s15.discussion.Main" />
+    <configuration name="ArrayListStudent" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s17.discussion.ArrayListStudent" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s15.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s17.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -218,12 +219,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="com.joysistvi.s16.activity.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s16.activity.Main" />
+    <configuration name="TodoManager" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s17.activity.TodoManager" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s16.activity.*" />
+          <option name="PATTERN" value="com.joysistvi.s17.activity.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -231,12 +232,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="com.joysistvi.s16.discussion.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s16.discussion.Main" />
+    <configuration name="com.joysistvi.s17.discussion.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s17.discussion.Main" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s16.discussion.*" />
+          <option name="PATTERN" value="com.joysistvi.s17.discussion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -246,11 +247,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.com.joysistvi.s16.activity.Main" />
-        <item itemvalue="Application.com.joysistvi.s16.discussion.Main" />
-        <item itemvalue="Application.Main" />
-        <item itemvalue="Application.JumpFunction" />
-        <item itemvalue="Application.com.joysistvi.s15.discussion.Main" />
+        <item itemvalue="Application.TodoManager" />
+        <item itemvalue="Application.ArrayListStudent" />
+        <item itemvalue="Application.ArrayListColorGame" />
+        <item itemvalue="Application.ArrayListCars" />
+        <item itemvalue="Application.com.joysistvi.s17.discussion.Main" />
       </list>
     </recent_temporary>
   </component>
@@ -274,5 +275,9 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
