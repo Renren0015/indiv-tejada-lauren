@@ -6,12 +6,17 @@
   <component name="ChangeListManager">
     <list default="true" id="ad4b2679-4f3b-4cd4-8398-f2b3f4c4cd2a" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s20/discussion/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s20/discussion/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="b80d51e6-b16c-429d-bc32-d1a102f44ea0" value="" />
+    </colors>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -151,6 +156,7 @@
     "Application.com.joysistvi.s16.activity.Main.executor": "Run",
     "Application.com.joysistvi.s16.discussion.Main.executor": "Run",
     "Application.com.joysistvi.s17.discussion.Main.executor": "Run",
+    "Application.com.joysistvi.s20.activity.Main.executor": "Run",
     "Maven.indiv-tejada-lauren [deploy].executor": "Run",
     "Maven.indiv-tejada-lauren [install].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -168,6 +174,11 @@
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
     "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
   }
 }]]></component>
   <component name="RecentsManager">
@@ -185,7 +196,7 @@
       <recent name="com.joysistvi.s11.discussion" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="Application.com.joysistvi.s20.activity.Main">
     <configuration name="HashMapPriceList" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.joysistvi.s18.discussion.HashMapPriceList" />
       <module name="indiv-tejada-lauren" />
@@ -238,12 +249,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TodoManager" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s17.activity.TodoManager" />
+    <configuration name="com.joysistvi.s20.activity.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.joysistvi.s20.activity.Main" />
       <module name="indiv-tejada-lauren" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.joysistvi.s17.activity.*" />
+          <option name="PATTERN" value="com.joysistvi.s20.activity.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -253,11 +264,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.com.joysistvi.s20.activity.Main" />
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.HashMapPriceList" />
         <item itemvalue="Application.LinkedListColor" />
         <item itemvalue="Application.HashSetColor" />
-        <item itemvalue="Application.TodoManager" />
       </list>
     </recent_temporary>
   </component>
@@ -281,6 +292,17 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/joysistvi/s20/discussion/Main.java</url>
+          <line>206</line>
+          <option name="timeStamp" value="18" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
