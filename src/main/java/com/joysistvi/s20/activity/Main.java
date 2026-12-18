@@ -22,7 +22,7 @@ public class Main {
         //updateAlbum(13, "Updated Album", 2026, 1);
         //deleteAlbum(28);
         //searchAlbums("Updated Album");
-        //viewArchivedAlbums();
+        //viewAllArchivedAlbums();
         //archiveAlbum(13);
         //restoreAlbum(13);
 
@@ -32,7 +32,7 @@ public class Main {
         //updateSong(25, "Updated Song", "Updated OPM", "3:33", 1);
         //deleteSong(28);
         //searchSongs("Updated Song");
-        //viewArchivedSongs();
+        //viewAllArchivedSongs();
         //archivedSong(25);
         //restoreSong(25);
 
@@ -203,7 +203,7 @@ public class Main {
         }
     }
 
-    static void viewArchivedAlbums() {
+    static void viewAllArchivedAlbums() {
 
         String query =
                 "SELECT albums.id, albums.name, albums.year, artists.name AS artist_name " +
@@ -450,7 +450,7 @@ public class Main {
         }
     }
 
-    static void viewArchivedSongs() {
+    static void viewAllArchivedSongs() {
 
         String query =
                 "SELECT songs.id, songs.title, songs.genre, songs.length, " +
@@ -497,7 +497,7 @@ public class Main {
 
             if (rowsAffected > 0) {
                 System.out.println("\nSongs archived successfully.\n");
-                viewArchivedSongs();
+                viewAllArchivedSongs();
             } else {
                 System.out.println("\nNo Songs was archived.");
             }
