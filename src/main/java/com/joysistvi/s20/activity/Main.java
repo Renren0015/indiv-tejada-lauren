@@ -39,8 +39,6 @@ public class Main {
         viewAlbumById(1);
         viewSongById(25);
 
-
-
     }
 
     static Connection connect() throws SQLException {
@@ -483,7 +481,7 @@ public class Main {
         }
     }
 
-    static void archiveSong(int id) {
+    static void archivedSong(int id) {
 
         String query = "UPDATE songs SET is_archived = 1 WHERE id = ?";
 
