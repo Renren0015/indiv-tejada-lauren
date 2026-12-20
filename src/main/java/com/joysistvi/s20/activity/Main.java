@@ -10,7 +10,7 @@ import java.sql.Statement;
 public class Main {
 
 
-    static String url = "jdbc:mysql://localhost:3306/recording_studio_db";
+    static String url = "jdbc:mysql://localhost:3306/studio_db";
     static String username = "root";
     static String password = "";
 
@@ -38,6 +38,11 @@ public class Main {
 
         viewAlbumById(1);
         viewSongById(25);
+
+        viewAllAlbums();
+        viewAllSongs();
+        viewArchivedAlbums();
+        viewArchivedSongs();
 
     }
 
@@ -481,7 +486,7 @@ public class Main {
         }
     }
 
-    static void archivedSong(int id) {
+    static void archiveSong(int id) {
 
         String query = "UPDATE songs SET is_archived = 1 WHERE id = ?";
 
