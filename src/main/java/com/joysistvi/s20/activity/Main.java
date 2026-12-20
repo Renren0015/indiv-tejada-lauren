@@ -39,10 +39,7 @@ public class Main {
         viewAlbumById(1);
         viewSongById(25);
 
-        viewAllAlbums();
-        viewAllSongs();
-        viewArchivedAlbums();
-        viewArchivedSongs();
+
 
     }
 
